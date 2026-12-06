@@ -25,13 +25,9 @@ I'm a Software Engineering undergraduate at Singapore Management University, bas
 
 <div align="center">
 
-<img src="./assets/divider.svg" width="100%" alt="" />
-
 ## 🛰️ Tech stack
 
 <img src="https://skillicons.dev/icons?i=js,html,css,vue,nodejs,express,php,git,github,vscode&theme=dark" alt="Tech stack icons" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 🚀 Featured projects
 
