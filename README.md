@@ -6,8 +6,8 @@
 
 I'm a Software Engineering undergraduate at Singapore Management University, based in Singapore. I like solving, real-world problems by creating software people can use.
 
-🤝 Open to: internships and collaborations in full-stack / software engineering
-🛠️ Tech stack
+🤝 Open to: internships and collaborations in full-stack / software engineering <br>
+🛠️ Tech stack:
 <div align="center"> <img src="https://skillicons.dev/icons?i=js,html,css,vue,nodejs,express,php,git,github,vscode&theme=dark" alt="Tech stack icons" /> </div>
 
 🚀 Featured projects
