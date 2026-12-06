@@ -1,7 +1,7 @@
-<!-- Save this file as README.md in a PUBLIC repo named exactly: CJWmort --> 
+
 <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Chin%20Jun%20Wen&fontSize=58&fontAlignY=36&desc=Software%20Engineering%20%40%20Singapore%20Management%20University&descSize=18&descAlignY=58" alt="Header banner" width="100%" /> <a href="https://github.com/CJWmort"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6C8EF5&center=true&vCenter=true&width=640&lines=Software+Engineering+student+%40+SMU;Full-stack+web+developer;Building+tools+for+real+events+and+real+users;Open+to+internship+opportunities" alt="Typing animation" /> </a> <br/>
 
-[![Email](https://img.shields.io/badge/Email-you%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](cjwmort@gmail.com) 
+[![cjwmort@gmail.com](https://img.shields.io/badge/Email-you%40example.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](cjwmort@gmail.com) 
 </div>
 👋 About me
 
