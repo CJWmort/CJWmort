@@ -69,12 +69,6 @@ I'm a Software Engineering undergraduate at Singapore Management University, bas
 
 <img src="./assets/divider.svg" width="100%" alt="" />
 
-## 📊 Stats from orbit
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=CJWmort&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0b0d2a&title_color=b9c8ff&icon_color=ff7ac8" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CJWmort&layout=compact&theme=tokyonight&hide_border=true&bg_color=0b0d2a&title_color=b9c8ff" alt="Top languages" />
-
-<img src="./assets/divider.svg" width="100%" alt="" />
 
 ## 📫 Let's connect
 
