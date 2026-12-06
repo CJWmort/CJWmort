@@ -18,6 +18,6 @@ I'm a Software Engineering undergraduate at Singapore Management University, bas
 
 I'm always happy to talk about software, projects, or internship opportunities.
 
-💼 LinkedIn: [browse my Linkedin](https://www.linkedin.com/in/chin-jun-wen-586342245/))
+💼 LinkedIn: [browse my LinkedIn](https://www.linkedin.com/in/chin-jun-wen-586342245/)<br>
 🐙 GitHub: @CJWmort<br>
 🌐 Portfolio: [view my portfolio](https://junwen.vercel.app/) <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="Footer banner" width="100%" /> </div>
